@@ -10,7 +10,7 @@ export const socialLinks = [
   { label: 'Email', href: 'mailto:akshat.gururaj@gmail.com', icon: 'fas fa-envelope' },
   {
     label: 'Scholar',
-    href: 'https://scholar.google.com/',
+    href: 'https://scholar.google.com/citations?user=afBmyAwAAAAJ&hl=en',
     icon: 'fas fa-graduation-cap',
   },
   { label: 'CV (Detailed)', href: './Akshat_G_CV.pdf', icon: 'fas fa-file-lines' },
@@ -24,161 +24,180 @@ export const socialLinks = [
 ]
 
 export const bio = [
-  'I am a Computer Science Honours student at <a href="https://www.manipal.edu/mu/campuses/mahe-bengaluru/academics/institution-list/mit-blr.html" target="_blank" rel="noopener noreferrer">Manipal Institute of Technology</a> specializing in AI with a Minor in AI for Healthcare, and an AI Research Intern at <a href="https://www.shell.in" target="_blank" rel="noopener noreferrer">Shell R&D</a>.',
-  'My research interests focus on computer vision and data-efficient, data-centric machine learning—specifically representation pretraining (DDPMs) and structural constraints in hierarchical vision models (HiME).',
+  'I am currently a Machine Learning Intern at <a href="https://hyperverge.co/" target="_blank" rel="noopener noreferrer">HyperVerge</a>, and a Computer Science (Honors) student at <a href="https://www.manipal.edu/mu/campuses/mahe-bengaluru/academics/institution-list/mit-blr.html" target="_blank" rel="noopener noreferrer">Manipal Institute of Technology</a> specializing in AI with a Minor in AI for Healthcare.',
+  'Previously, I was a Machine Learning Research Intern at <a href="https://www.shell.in" target="_blank" rel="noopener noreferrer">Shell R&amp;D</a> working on hierarchical vision models (HiME), and co-founded an AI MedTech startup. More details on my <a href="/experience.html" data-nav="experience">industry experience</a>.',
+  'My research interests focus on computer vision and data-efficient, data-centric machine learning—specifically representation pretraining (DDPMs), semi-supervised segmentation, and structural constraints in vision models.',
 ]
 
 export const experience = [
   {
-    role: 'Intern, Multiphysics AI and Product Innovation',
+    role: 'Machine Learning Intern',
+    org: 'HyperVerge',
+    logo: './images/experience/hyperverge.png',
+    invertInDark: true,
+    location: 'Bengaluru, India',
+    period: 'Dec 2026 – Present',
+    points: [],
+  },
+  {
+    role: 'Machine Learning Research Intern',
     org: 'Shell India Markets Private Limited',
     logo: './images/experience/shell.svg',
     location: 'Bengaluru, India',
-    period: 'Jun 2026 – Aug 2026',
+    period: 'Jul 2026 – Aug 2026',
     points: [
-      'Designed and trained HiME (Hierarchical Multi-label Estimator), a custom neural network architecture for hierarchical gear defect classification, achieving 100% hierarchy consistency.',
-      'Built a standalone desktop application that runs the entire pipeline locally on client PCs: from AI defect inspection and human-in-the-loop corrections to unstructured-to-structured data conversion and automated report generation.',
-      'Integrated a fine-tuned instruct LLM to draft diagnostic write-ups, automatically filling and exporting custom report templates to ship directly to downstream teams.',
-      'Owned the end-to-end MLOps pipeline (scoping, data engineering, modeling, and deployment) optimized for CPU edge compute, achieving sub-second inference latency and embedded logging.',
-      'Engineered monitoring, fine-tuning scripts, and retraining pipelines; leveraged a model-centric approach to manage initial data scarcity while curating a larger dataset to support future automation.',
+      'Supervised by Vishal Ahuja under the Multiphysics AI and Product Innovation group.',
+      'Developed HiME (Hierarchical Multi-label Estimator), a novel architecture for classifying hierarchical defect categories in industrial gears for Lubricants Americas, achieving 91% accuracy across defect levels with 100% logical consistency.',
+      'Architected a multi-model inference pipeline coordinating specialized vision backbones (ConvNeXt, DeepLabV3, ResNet-50) to corroborate and contextualize defect diagnostics.',
+      'Deployed a client-side application converting model outputs into structured reports via a fine-tuned language model with human-in-the-loop validation, cutting report generation from days to approximately one hour.',
     ],
   },
   {
-    role: 'Co-Founder & ML Engineer',
+    role: 'Co-founder & Founding Machine Learning Engineer',
     org: 'Sensera',
     logo: './images/experience/sensera.png',
     location: 'Bengaluru, India',
-    period: 'Feb 2026 – Jun 2026',
+    period: 'Jan 2026 – Jun 2026',
     codeUrl: 'https://github.com/voyager2005',
-    doiUrl: 'https://doi.org/10.5281/zenodo.22013979',
+    doiUrl: 'https://doi.org/10.5281/zenodo.22013978',
     points: [
-      'Co-founded an AI MedTech startup building intelligent Personal Health Records; shipped a full-stack platform supporting medication tracking, vitals, and document management for 50+ daily active users.',
-      'Architected an asynchronous document-processing pipeline that decoupled OCR and NLP inference across 10 parallel GPU workers, reducing end-to-end latency to 3 s warm-start and 10 s cold-start.',
-      'Implemented semantic search over medical records using pgvector and row-level security, enabling sub-second retrieval while isolating user data.',
-      'Deployed a self-hosted LLM pipeline for summarization and structured information extraction, keeping sensitive patient data within self-hosted infrastructure.',
-      'Core ML infrastructure and proprietary medical AI assets were acquired following product development.',
+      'Built a patient-owned Personal Health Record (PHR) platform supporting medication tracking, vitals, and document management for 50+ daily active users; open-sourced on exit.',
+      'Architected an async document-processing pipeline decoupling OCR and NLP inference across 10 parallel GPU workers (3 s warm-start, 10 s cold-start).',
+      'Implemented sub-second, user-isolated semantic search over medical records (pgvector, row-level security) and a self-hosted LLM pipeline for summarization and structured extraction.',
     ],
   },
   {
-    role: 'Machine Learning Lead',
+    role: 'Researcher, Lead – Computer Vision & Machine Learning',
     org: 'CEAM — Center of Excellence in Autonomous Mobility',
     logo: './images/experience/ceam.jpeg',
     location: 'Bengaluru, India',
-    period: 'Aug 2025 – Aug 2026',
-    codeUrl: 'https://github.com/voyager2005/maveric-perception-stack',
+    period: 'Aug 2025 – Present',
+    codeUrl: 'https://github.com/orgs/CEAM-MITBLR/repositories',
     doiUrl: 'https://doi.org/10.5281/zenodo.22018680',
     points: [
-      'Led a 16-member computer vision team developing Project MAVERIC, an autonomous perception stack for real-time robotic navigation.',
-      'Engineered high-performance perception pipelines using optimized C++ (Eigen) and NumPy, delivering real-time semantic segmentation (56 Hz) and object detection (16 FPS).',
-      'Developed a custom LiDAR-camera fusion pipeline enabling accurate 3D scene understanding and supporting real-time path planning.',
+      'Aided in establishing the perception and machine learning wing for autonomous mobility, leading a 16-member computer vision team on Project MAVERIC.',
+      'Engineered real-time perception and LiDAR-camera fusion pipelines in optimized C++ (Eigen) and NumPy (56 Hz semantic segmentation, 16 FPS object detection).',
+      'Researched few-shot pattern recognition, self-supervised pattern discovery in unlabeled image streams, and lightweight edge vision models; all code is open-sourced.',
     ],
   },
 ]
 
 export const skills = [
-  { tag: 'programming', items: 'Python, TypeScript / JavaScript, Java, C, C++, SQL, Bash' },
   {
-    tag: 'ml frameworks',
-    items:
-      'PyTorch, TensorFlow, HuggingFace Transformers, Sentence-Transformers, TensorRT, ONNX Runtime, OpenCV, scikit-learn',
+    tag: 'languages',
+    items: 'Python, C / C++, Java, TypeScript / JavaScript, SQL, Bash',
   },
   {
-    tag: 'core expertise',
+    tag: 'ml & vision',
     items:
-      'Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Generative AI',
+      'PyTorch, TensorFlow, HuggingFace, TensorRT, ONNX Runtime, OpenCV, Computer Vision, LLMs & RAG, Semi-Supervised & Transfer Learning',
   },
   {
-    tag: 'llms & rag',
+    tag: 'systems & data',
     items:
-      'LLMs, Retrieval-Augmented Generation (RAG), Dense Retrieval, Semantic Search, Vector Embeddings, Transfer Learning, Fine-tuning',
+      'Docker, Modal, AWS, GCP, FastAPI, PostgreSQL, pgvector, Supabase, React / React Native, ROS 2',
   },
-  {
-    tag: 'systems & cloud',
-    items:
-      'Docker, Modal (Serverless GPU), Supabase, Google Cloud (OAuth, Drive API), AWS',
-  },
-  {
-    tag: 'databases',
-    items:
-      'PostgreSQL (Schema Design, Row-Level Security, Migrations, Indexing), pgvector (HNSW ANN)',
-  },
-  { tag: 'frontend & backend', items: 'React Native (Expo SDK 54), React, FastAPI, Pydantic' },
 ]
 
 export const publicationsConfig = {
-  scholarUrl: 'https://scholar.google.com/',
+  scholarUrl: 'https://scholar.google.com/citations?user=afBmyAwAAAAJ&hl=en',
 }
 
 export const publications = [
   {
-    title: 'Unsupervised Anatomical Feature Learning via Denoising Diffusion Probabilistic Models',
+    featured: true,
+    title: 'Unsupervised Anatomical Feature Learning via Diffusion Models',
     thumb: './images/publications/diffusion.png',
-    authors: 'G. Akshat, S. Bhatnagar, S. Ankalaki, T. K. Mishra',
-    venue: 'Submitted to IEEE Access, under peer review',
-    blurb: 'We propose using DDPM pretraining on unlabeled abdominal CT scans (BTCV dataset) to learn robust anatomical priors, showing that diffusion encoders retain over 80% of fully-supervised performance with only 10% of labels.',
-    links: [
-      { label: 'arXiv', href: 'https://doi.org/10.48550/arXiv.2608.25693' }
-    ],
+    authors: 'Akshat G, Divyansh Gupta, Shaleen Bhatnagar, Shilpa Ankalaki, Tusar Kanti Mishra',
+    venue: 'Accepted at IEEE Access',
+    blurb:
+      'DDPM pretraining on unlabeled abdominal CT scans (BTCV) learns robust anatomical priors, retaining over 80% of fully-supervised performance with only 10% of labels.',
+    links: [{ label: 'arXiv', href: 'https://doi.org/10.48550/arXiv.2608.25693' }],
   },
   {
-    title: 'Quality-Controlled Synthetic Medical Data Generation',
-    thumb: './images/publications/synthetic_gan.svg',
-    authors: 'G. Akshat, R. R',
-    venue: 'Honors Thesis; in preparation for journal publication',
-    blurb: 'We develop a Teacher-Student semi-supervised framework using conditional GANs to synthesize high-quality lumbar spine MRI slices while filtering out synthetic noise through a novel quality assessment metric.',
-    links: [],
-  },
-  {
-    title: 'Data-Centric Polyp Segmentation for Colorectal Cancer Detection',
+    featured: true,
+    title: 'Boundary-Aware Multi-Class Annotation for Colorectal Polyp Segmentation',
     thumb: './images/publications/polyp_seg.png',
-    authors: 'G. Akshat, R. R',
-    venue: 'Under peer review, Scientific Reports',
-    blurb: 'We engineer a data-centric preprocessing pipeline with enhanced ground-truth labels and a deep learning model for polyp segmentation, achieving a Dice score of 0.9525.',
+    authors: 'Akshat G, Rashmi R',
+    venue: 'Under review at IEEE Access',
+    blurb:
+      'A data-centric preprocessing and boundary-aware annotation pipeline for colorectal polyp segmentation, achieving a Dice score of 0.9525.',
     links: [],
   },
   {
-    title: 'Nucleus Segmentation in H&E-Stained Histopathology Images',
+    featured: false,
+    title: 'Automated Nucleus Segmentation in Histology Images: An Attention U-Net Approach',
     thumb: './images/publications/nucleus.png',
-    authors: 'G. Akshat, T. K. Mishra',
-    venue: 'SAGE Digital Health (Accepted, awaiting publication)',
-    blurb: 'We present a comparative analysis of deep learning architectures on the MoNuSeg dataset, achieving competitive results for nuclear segmentation in clinical tissue samples.',
-    links: [],
+    authors: 'Akshat G, Divyansh Gupta, Tusar Kanti Mishra',
+    venue: 'Accepted at Digital Health (SAGE Publications)',
+    blurb:
+      'Comparative analysis of deep learning architectures on the MoNuSeg dataset for nuclear segmentation in H&E-stained histopathology.',
+    links: [{ label: 'arXiv', href: 'https://doi.org/10.48550/arXiv.2610.31902' }],
   },
   {
-    title: 'Semi-Supervised Learning on Constrained Datasets',
-    thumb: './images/publications/semi_supervised.png',
-    authors: 'G. Akshat, R. R, G. Surathkal',
+    featured: false,
+    title: 'Anatomical Plausibility Distribution Filtering for GAN-Augmented Lumbar Spine MRI',
+    thumb: './images/publications/synthetic_gan.svg',
+    authors: 'Akshat G, Divyansh Gupta, Rashmi R',
     venue: 'Manuscript in preparation',
-    blurb: 'We design an adaptive confidence-thresholding strategy based on pixel-wise uncertainty to stabilize attention U-Net training under extreme label scarcity (50 labeled samples).',
+    blurb:
+      'Teacher-Student semi-supervised framework using conditional GANs with a novel quality assessment metric to filter synthetic lumbar spine MRI slices.',
     links: [],
   },
   {
-    title: 'Segmenting Lung Regions for TB Detection',
+    featured: false,
+    title: 'Refining Decision Boundaries in Semi-Supervised Learning',
+    thumb: './images/publications/semi_supervised.png',
+    authors: 'Akshat G, Rashmi R',
+    venue: 'Under review at Biomedical Signal Processing and Control (Elsevier)',
+    blurb:
+      'Adaptive confidence-thresholding based on pixel-wise uncertainty to stabilize attention U-Net training under extreme label scarcity (50 labeled samples).',
+    links: [],
+  },
+  {
+    featured: false,
+    title: 'Benchmarking U-Net Variants for Lung Segmentation in Chest X-Rays',
     thumb: './images/publications/lung_seg.png',
-    authors: 'G. Akshat, R. R',
-    venue: 'Accepted and published at CVIP 2025; awaiting publication in Springer CCIS book series',
-    blurb: 'Different U-Net encoder blocks have their own function; we benchmarked when to use what type of U-Net.',
+    authors: 'Akshat G, Divyansh Gupta, Rashmi R',
+    venue: 'Presented at CVIP 2025, IIT Ropar (Springer CCIS)',
+    blurb:
+      'Systematic benchmark of U-Net encoder blocks for lung region segmentation in chest X-rays.',
     links: [],
   },
   {
+    featured: false,
     title: 'Binary Classification of Galaxies Using Machine Learning and Deep Learning',
     thumb: './images/publications/galaxies.svg',
-    authors: 'N. Mishra, G. Akshat, U. Moorthy, V. E. Sathishkumar',
-    venue: 'Data Science and Exploration in Artificial Intelligence (CODE-AI 2025), Springer CCIS, 2026, pp. 88–98',
-    blurb: 'We evaluate different machine learning and deep learning architectures to improve classification accuracy for galaxy morphology.',
+    authors: 'Nitya Mishra, G. Akshat, Usha Moorthy, V. E. Sathishkumar',
+    venue:
+      'Data Science and Exploration in Artificial Intelligence (CODE-AI 2025), Springer, 2026, pp. 88–98',
+    blurb:
+      'Evaluation of machine learning and deep learning architectures for galaxy morphology classification.',
     links: [
-      { label: 'DOI', href: 'https://doi.org/10.1007/978-3-032-19318-6_9' }
+      { label: 'Springer', href: 'https://link.springer.com/chapter/10.1007/978-3-032-19318-6_9' },
     ],
   },
 ]
 
 export const education = {
   school: 'Manipal Institute of Technology',
-  logo: './images/education/mit_logo.jpg',
   location: 'Bengaluru, India',
-  degree: 'B.Tech (Honours), Computer Science and Engineering',
-  period: 'Jul 2023 – May 2027',
-  details: ['Specialization: Artificial Intelligence', 'CGPA: 9.56 / 10'],
+  degree: 'B.Tech (Honors), Computer Science and Engineering (Artificial Intelligence)',
+  minor: 'Minor: AI in Healthcare',
+  period: '2023 – 2027 (Expected)',
+  gpa: 'Ranked top 5% out of 981 students every year · GPA: 9.55 / 10',
+  scholarship: {
+    label: 'MAHE Achiever Scholarship (2023–24, 2024–25, 2025–26)',
+    href: 'https://github.com/voyager2005/voyager2005.github.io/blob/main/docs/scholarship.jpg',
+  },
+  undergradResearch: {
+    role: 'Undergraduate Researcher',
+    org: 'Manipal Academy of Higher Education (MAHE)',
+    period: 'May 2025 – Present',
+    advisors: 'Dr. Rashmi R, Dr. Tusar Kanti Mishra',
+    summary:
+      'Semi-supervised segmentation, data-centric AI, diffusion models, and transfer learning.',
+  },
 }
 
 export const mentors = [
@@ -199,12 +218,14 @@ export const mentors = [
 export const writings = [
   {
     title: 'Deep Learning for CV (Beginner Series) - Article 1',
-    description: 'An introductory guide covering the foundational math, matrix operations, and simple network layers for Computer Vision.',
+    description:
+      'An introductory guide covering the foundational math, matrix operations, and simple network layers for Computer Vision.',
     pdfUrl: 'https://doi.org/10.5281/zenodo.22102050',
   },
   {
     title: 'Deep Learning for CV (Beginner Series) - Article 2',
-    description: 'An in-depth article exploring backpropagation, optimization techniques, and practical neural network training paradigms.',
+    description:
+      'An in-depth article exploring backpropagation, optimization techniques, and practical neural network training paradigms.',
     pdfUrl: 'https://doi.org/10.5281/zenodo.22102112',
   },
 ]
@@ -212,17 +233,20 @@ export const writings = [
 export const projects = [
   {
     title: 'cpp-neural-net',
-    description: 'From-scratch C++ implementations of artificial neural network architectures, forward pass, and backpropagation optimization routines.',
+    description:
+      'From-scratch C++ implementations of artificial neural network architectures, forward pass, and backpropagation optimization routines.',
     githubUrl: 'https://github.com/voyager2005/cpp-neural-net',
   },
   {
     title: 'an-atom',
-    description: 'A modular, header-only C++ library containing from-scratch implementations of fundamental machine learning components and neural layers.',
+    description:
+      'A modular, header-only C++ library containing from-scratch implementations of fundamental machine learning components and neural layers.',
     githubUrl: 'https://github.com/voyager2005/an-atom',
   },
   {
     title: 'Structure-Preserving Stain Transfer',
-    description: 'A technical implementation of Vahadane et al. structure-preserving stain transfer for digital histopathology images to reduce color variations.',
+    description:
+      'A technical implementation of Vahadane et al. structure-preserving stain transfer for digital histopathology images to reduce color variations.',
     doiUrl: 'https://doi.org/10.5281/zenodo.22092812',
   },
 ]
