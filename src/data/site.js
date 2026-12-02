@@ -109,10 +109,13 @@ export const publications = [
     title: 'Unsupervised Anatomical Feature Learning via Diffusion Models',
     thumb: './images/publications/diffusion.png',
     authors: 'Akshat G, Divyansh Gupta, Shaleen Bhatnagar, Shilpa Ankalaki, Tusar Kanti Mishra',
-    venue: 'Accepted at IEEE Access',
+    venue: 'Published in IEEE Access',
     blurb:
       'DDPM pretraining on unlabeled abdominal CT scans (BTCV) learns robust anatomical priors, retaining over 80% of fully-supervised performance with only 10% of labels.',
-    links: [{ label: 'arXiv', href: 'https://doi.org/10.48550/arXiv.2608.25693' }],
+    links: [
+      { label: 'IEEE Access', href: 'https://ieeexplore.ieee.org/document/11816341' },
+      { label: 'arXiv', href: 'https://doi.org/10.48550/arXiv.2608.25693' },
+    ],
   },
   {
     featured: true,
