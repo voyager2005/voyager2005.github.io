@@ -33,7 +33,7 @@ export const experience = [
   {
     role: 'Machine Learning Intern',
     org: 'HyperVerge',
-    logo: './images/experience/hyperverge.png',
+    logo: './images/experience/hyperverge.webp',
     invertInDark: true,
     location: 'Bengaluru, India',
     period: 'Dec 2026 – Present',
@@ -42,7 +42,7 @@ export const experience = [
   {
     role: 'Machine Learning Research Intern',
     org: 'Shell India Markets Private Limited',
-    logo: './images/experience/shell.svg',
+    logo: './images/experience/shell.png',
     location: 'Bengaluru, India',
     period: 'Jul 2026 – Aug 2026',
     points: [
@@ -181,6 +181,7 @@ export const publications = [
 
 export const education = {
   school: 'Manipal Institute of Technology',
+  logo: './images/education/mit_logo.jpg',
   location: 'Bengaluru, India',
   degree: 'B.Tech (Honors), Computer Science and Engineering (Artificial Intelligence)',
   minor: 'Minor: AI in Healthcare',

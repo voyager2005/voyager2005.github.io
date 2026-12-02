@@ -191,46 +191,55 @@ export default function App() {
 
             <section className="section" id="education">
               <h2 className="section-heading">education</h2>
-              <div className="plain-entry">
-                <div className="entry-head">
-                  <div>
-                    <p className="entry-role">{education.school}</p>
-                    <p className="entry-org">
-                      {education.degree} <span className="entry-loc">· {education.minor}</span>
+              <article className="experience-card">
+                {education.logo && (
+                  <div className="experience-logo-wrap">
+                    <img className="experience-logo" src={education.logo} alt={education.school} />
+                  </div>
+                )}
+                <div className="experience-body">
+                  <div className="plain-entry">
+                    <div className="entry-head">
+                      <div>
+                        <p className="entry-role">{education.school}</p>
+                        <p className="entry-org">
+                          {education.degree} <span className="entry-loc">· {education.minor}</span>
+                        </p>
+                      </div>
+                      <p className="entry-period">{education.period}</p>
+                    </div>
+                    <p className="plain-detail">{education.gpa}</p>
+                    <p className="plain-detail">
+                      Scholarship:{' '}
+                      <a
+                        href={education.scholarship.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {education.scholarship.label}
+                      </a>
                     </p>
                   </div>
-                  <p className="entry-period">{education.period}</p>
-                </div>
-                <p className="plain-detail">{education.gpa}</p>
-                <p className="plain-detail">
-                  Scholarship:{' '}
-                  <a
-                    href={education.scholarship.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {education.scholarship.label}
-                  </a>
-                </p>
-              </div>
 
-              {education.undergradResearch && (
-                <div className="plain-entry plain-subentry">
-                  <div className="entry-head">
-                    <div>
-                      <p className="entry-role">{education.undergradResearch.role}</p>
-                      <p className="entry-org">
-                        {education.undergradResearch.org}{' '}
-                        <span className="entry-loc">
-                          · Advisors: {education.undergradResearch.advisors}
-                        </span>
-                      </p>
+                  {education.undergradResearch && (
+                    <div className="plain-entry plain-subentry">
+                      <div className="entry-head">
+                        <div>
+                          <p className="entry-role">{education.undergradResearch.role}</p>
+                          <p className="entry-org">
+                            {education.undergradResearch.org}{' '}
+                            <span className="entry-loc">
+                              · Advisors: {education.undergradResearch.advisors}
+                            </span>
+                          </p>
+                        </div>
+                        <p className="entry-period">{education.undergradResearch.period}</p>
+                      </div>
+                      <p className="plain-detail">{education.undergradResearch.summary}</p>
                     </div>
-                    <p className="entry-period">{education.undergradResearch.period}</p>
-                  </div>
-                  <p className="plain-detail">{education.undergradResearch.summary}</p>
+                  )}
                 </div>
-              )}
+              </article>
             </section>
           </>
         ) : currentTab === 'research' ? (
